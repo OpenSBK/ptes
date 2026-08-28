@@ -76,7 +76,7 @@ Each level requires progressively more human involvement and expertise, with cle
 
 ## Technical Guidelines
 
-The accompanying Technical Guidelines document provides detailed procedures and methodologies for executing each phase of the penetration test. This resource will be updated to reflect modern technologies, attack techniques, and defensive measures as the second phase in this project.
+The accompanying Technical Guidelines provide detailed procedures for executing each phase of the penetration test. Activity pages are being extracted into [`technical-guidelines/`](technical-guidelines/README.md). Intelligence Gathering starts at [`technical-guidelines/intelligence-gathering/`](technical-guidelines/intelligence-gathering/README.md). The original monolith, [`PTES_technical_guidelines.md`](PTES_technical_guidelines.md), remains until each phase is moved.
 
 ## Conclusion: The Future of Penetration Testing
 
