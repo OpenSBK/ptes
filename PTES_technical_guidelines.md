@@ -1,5 +1,7 @@
 This section is designed to be the PTES technical guidelines that help define certain procedures to follow during a penetration test. Something to be aware of is that these are only baseline methods that have been used in the industry. They will need to be continuously updated and changed upon by the community as well as within your own standard. Guidelines are just that, something to drive you in a direction and help during certain scenarios, but not an all encompassing set of instructions on how to perform a penetration test. Think outside of the box.
 
+**Migration in progress:** new activity pages live under [`technical-guidelines/`](technical-guidelines/README.md). This file remains until each phase is extracted. Intelligence Gathering is rewritten under [`technical-guidelines/intelligence-gathering/`](technical-guidelines/intelligence-gathering/README.md).
+
 [[Image:images/PTES-TG_Logo.png|center|frameless|300px]]
 
 
@@ -255,6 +257,8 @@ The software requirements are based upon the engagement scope, however we<nowiki
 Intelligence Gathering is the phase where data or "intelligence" is gathered to assist in guiding the assessment actions.  At the broadest level this intelligence gathering includes information about employees, facilities, products and plans.  Within a larger picture this intelligence will include potentially secret or private "intelligence" of a competitor, or information that is otherwise relevant to the target.
 
 ===OSINT===
+Rewritten as activity `ig.osint`: [`technical-guidelines/intelligence-gathering/osint.md`](technical-guidelines/intelligence-gathering/osint.md). The material below is retained until this section is removed.
+
 Open Source Intelligence (OSINT) in the simplest of terms is locating, and analyzing publically (open) available sources of information.  The key component here is that this intelligence gathering process has a goal of producing current and relevant information that is valuable to either an attacker or competitor.  For the most part, OSINT is more than simply performing web searches using various sources.
 
 ====Corporate====
@@ -2491,6 +2495,8 @@ Dnsdict6, which is part of the THC IPv6 Attack Toolkit, is an IPv6 DNS dictionar
 [[:File:Penetration_Testing_Execution_32.png|Screenshot Here]]
 
 =====Port Scanning=====
+Rewritten as activity `ig.port-scan`: [`technical-guidelines/intelligence-gathering/port-scanning.md`](technical-guidelines/intelligence-gathering/port-scanning.md). The Nmap material below is retained until this section is removed.
+
 ======Nmap (Windows/Linux)======
 Nmap ("Network Mapper") is the de facto standard for network auditing/scanning.  Nmap runs on both Linux and Windows.  Nmap is available in both command line and GUI versions.  For the sake of this document, we will only cover the command line.
 
@@ -2859,6 +2865,8 @@ Alive6 offers numerous options, but can be simply run by just specifying the int
 [[:File:Penetration_Testing_Execution_40.png|Screenshot Here]]
 
 =====Port Scanning=====
+Rewritten as activity `ig.port-scan`: [`technical-guidelines/intelligence-gathering/port-scanning.md`](technical-guidelines/intelligence-gathering/port-scanning.md). The Nmap material below is retained until this section is removed.
+
 ======Nmap (Windows/Linux)======
 Nmap ("Network Mapper") is the de facto standard for network auditing/scanning.  Nmap runs on both Linux and Windows.  Nmap is available in both command line and GUI versions.  For the sake of this document, we will only cover the command line.
 

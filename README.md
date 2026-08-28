@@ -12,6 +12,10 @@ This modernized version represents an evolution of the original PTES framework, 
 
 We are actively seeking input from security professionals, penetration testers, and industry experts to help refine and improve the standard. Your contributions, suggestions, and critiques are valuable in ensuring this framework meets the evolving needs of the security community.
 
+## Technical Guidelines
+
+Procedure-level guidance is moving from the single file `PTES_technical_guidelines.md` into [`technical-guidelines/`](technical-guidelines/README.md). Intelligence Gathering (OSINT plus technical recon) is extracted first; start at [`technical-guidelines/intelligence-gathering/`](technical-guidelines/intelligence-gathering/README.md). The original file stays until each phase is extracted.
+
 ## About This Project
 
 This project is an attempt to both modernize PTES and its supporting documents and improve the methods for the community to submit updates and additions. Our goals include:
